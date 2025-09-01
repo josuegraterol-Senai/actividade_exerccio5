@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 5</title>
+    <link rel="stylesheet" href="_css/main.css" type="text/css">
+</head>
+<body>
+    <button onclick="visualizargato()">Visualizar Gato</button>
+    <button onclick="visualizarcao()">Visualizar Cachorro</button>
+    <button onclick="visualizarpassa()">Visualizar Passaro</button>
+
+    <div class="Imagem-container">
+    <img id="Imagem" src="" alt="" onmouseover="zommIn(this)"
+    onmouseout="zoomOut(this)">
+    
+</div>
+    
+    <script>
+      function visualizarcao(){
+        let ani1 = document.getElementById("Imagem")
+        if(ani1.src.match){
+            ani1.src = 'https://www.srperro.com/media/post/6e01cf49-0082-4777-be09-e9bcb5eec2ba.600x429.jpg';
+        }
+      }
+      function visualizargato (){
+        let ani2 = document.getElementById("Imagem")
+        if(ani2.src.match){
+            ani2.src = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Cy_ZBke5HbdeeUm4tdTqIyhXNmrr8WHMyw&s';
+        }
+      }
+      function visualizarpassa (){
+        let ani3 = document.getElementById("Imagem")
+        if(ani3.src.match){
+            ani3.src = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElne6_fYpXmwNWHSwYN36GlfXhyGCMR1g8w&s';
+        }
+      }
+    </script>
+</body>
+
+</html>

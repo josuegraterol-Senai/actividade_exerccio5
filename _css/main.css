@@ -1,0 +1,21 @@
+button{
+    display: flex;
+    justify-self: center;
+    background-color: lightblue;
+}
+body{
+    background-color: lightcoral;
+    text-align: center;
+}
+
+.Imagem-container{
+    display: inline-block;
+            overflow: hidden;
+            position: relative;
+}
+.Imagem-container img{
+    transition: transform 0.3s ease-in-out;
+}
+.Imagem-container:hover img {
+    transform: scale(1.2);
+}
